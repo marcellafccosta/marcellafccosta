@@ -1,6 +1,6 @@
 -----
 
-## <i> :wave: <b>Hi</b>, I'm Marcella Chaves
+## 👋 Olá, sou a Marcella Chaves
 
 
 <div align="center">
@@ -27,18 +27,19 @@
 
 -----
 
-Sobre mim:
-<div align="justify">
-Olá, sou a <code>Marcella</code>, tenho 21 anos e moro em Belo Horizonte. Sou estudante de Engenharia de Software na <a href="https://www.pucminas.br">PUC Minas</a>, atualmente no sétimo período, e venho construindo minha trajetória com foco em desenvolvimento de software, especialmente na área mobile iOS.
+## Sobre mim
 
-Ao longo da graduação, desenvolvi uma base em programação com <b>C, Java, JavaScript, Python e Dart</b>, além de experiência em desenvolvimento mobile com <b>SwiftUI</b> e <b>Flutter</b>, e backend com <b>Node.js</b>. Também tive contato com consumo e integração de APIs REST, bancos de dados relacionais como <b>MySQL</b> e <b>PostgreSQL</b>, versionamento com <b>Git/GitHub</b>, testes unitários com <b>XCTest</b>, <b>Jest</b> e <b>JUnit</b>, além de padrões e arquiteturas como <b>MVC</b>, <b>MVVM</b> e <b>DAO</b>.
+Olá, sou a Marcella Chaves, de Belo Horizonte. Sou formada em Engenharia de Software pela [PUC Minas](https://www.pucminas.br/) e atuo com desenvolvimento iOS.
 
-Participei do <b>HackaTruck MakerSpace</b>, experiência que fortaleceu minha base em Swift, IoT, integração com nuvem e desenvolvimento colaborativo, e em que atuei no desenvolvimento do projeto <code>SmartGarden</code>. Também fui bolsista no laboratório <a href="http://imscience.icei.pucminas.br/">IMScience</a>, participando da pesquisa <code>Smart Annotation and Interactive Segmentation Systems for Medical Images</code>, voltada a sistemas inteligentes de anotação e segmentação interativa de imagens médicas.
+Na [dti digital](https://www.dtidigital.com.br/), trabalhei no desenvolvimento e na manutenção de funcionalidades em Swift e SwiftUI para um produto internacional. Minha experiência inclui integração com APIs REST, correção de bugs, melhoria contínua do código e colaboração em equipe com Scrum, Git, GitHub, pull requests e revisões de código.
 
-Atualmente, trabalho como estagiária de Desenvolvimento de Software iOS na <a href="https://www.dtidigital.com.br">dti digital</a>, desenvolvendo e mantendo funcionalidades com <b>SwiftUI</b> em um produto internacional.
+**iOS:** Swift, SwiftUI, MVVM, protocolos, Server-Driven UI (SDUI), Swift Package Manager (SPM), Tuist, XCTest e Swift Testing.
 
-</div>
+**Conhecimentos complementares:** Flutter, Dart, Node.js, JavaScript, Python, C, Java, MySQL, PostgreSQL, Jest, JUnit, MVC e DAO.
 
+Participei do **HackaTruck MakerSpace**, onde ajudei a desenvolver o `SmartGarden`, um projeto mobile que integrou sensores, IoT e serviços em nuvem. Também fui bolsista no laboratório [IMScience](http://imscience.icei.pucminas.br/), onde contribuí para a pesquisa *Smart Annotation and Interactive Segmentation Systems for Medical Images*, voltada à anotação inteligente e à segmentação interativa de imagens médicas.
+
+Tenho interesse em oportunidades em desenvolvimento iOS, mobile e engenharia de software.
 
 -----
 
