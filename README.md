@@ -29,17 +29,19 @@
 
 ## Sobre mim
 
-Olá, sou a Marcella Chaves, de Belo Horizonte. Sou formada em Engenharia de Software pela [PUC Minas](https://www.pucminas.br/) e atuo com desenvolvimento iOS.
+Olá, sou a Marcella Chaves, de Belo Horizonte. Sou formada em Engenharia de Software pela [PUC Minas](https://www.pucminas.br/) com experiência em desenvolvimento iOS. Atualmente, trabalho no **Inter** como **Software Developer Analyst I**.
 
-Na [dti digital](https://www.dtidigital.com.br/), trabalhei no desenvolvimento e na manutenção de funcionalidades em Swift e SwiftUI para um produto internacional. Minha experiência inclui integração com APIs REST, correção de bugs, melhoria contínua do código e colaboração em equipe com Scrum, Git, GitHub, pull requests e revisões de código.
+Durante meu estágio de desenvolvimento iOS na [dti digital](https://www.dtidigital.com.br/), trabalhei no desenvolvimento e na manutenção de funcionalidades em Swift e SwiftUI para um produto internacional. Minha experiência inclui integração com APIs REST, correção de bugs, melhoria contínua do código e colaboração em equipe com Scrum, Git, GitHub, pull requests e revisões de código.
 
 **iOS:** Swift, SwiftUI, MVVM, protocolos, Server-Driven UI (SDUI), Swift Package Manager (SPM), Tuist, XCTest e Swift Testing.
 
 **Conhecimentos complementares:** Flutter, Dart, Node.js, JavaScript, Python, C, Java, MySQL, PostgreSQL, Jest, JUnit, MVC e DAO.
 
-Participei do **HackaTruck MakerSpace**, onde ajudei a desenvolver o `SmartGarden`, um projeto mobile que integrou sensores, IoT e serviços em nuvem. Também fui bolsista no laboratório [IMScience](http://imscience.icei.pucminas.br/), onde contribuí para a pesquisa *Smart Annotation and Interactive Segmentation Systems for Medical Images*, voltada à anotação inteligente e à segmentação interativa de imagens médicas.
+## Projetos e pesquisa
 
-Tenho interesse em oportunidades em desenvolvimento iOS, mobile e engenharia de software.
+- **SmartGarden · HackaTruck MakerSpace** — ajudei a desenvolver um app em SwiftUI que monitora a umidade do solo com sensores conectados e identifica espécies de plantas pela Gemini API. O projeto usou ESP8266, Node-RED e IBM Cloudant.
+- **Pesquisa aplicada · IMScience** — como bolsista, contribuí para a pesquisa *Smart Annotation and Interactive Segmentation Systems for Medical Images*, voltada à anotação inteligente e à segmentação interativa de imagens médicas.
+- **TCC · PUC Minas** — investiguei a avaliação de descrições geradas automaticamente para vídeos, comparando métricas automáticas com avaliações humanas.
 
 -----
 
