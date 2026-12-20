@@ -31,6 +31,19 @@
 
 Olá, sou a Marcella Chaves, de Belo Horizonte. Sou formada em Engenharia de Software pela [PUC Minas](https://www.pucminas.br/) com experiência em desenvolvimento iOS. Atualmente, trabalho no **Inter** como **Software Developer Analyst I**.
 
+## Experiência profissional
+
+### Inter · Software Developer Analyst I
+
+Atuo como desenvolvedora iOS na área de **Fraude e Risco**, contribuindo para a evolução do aplicativo com novas funcionalidades, manutenção e melhorias contínuas.
+
+- Desenvolvo funcionalidades com Swift e SwiftUI, aplicando Clean Architecture e MVVM modular.
+- Crio interfaces com Server-Driven UI (SDUI) no BFF, com integração para iOS e Android.
+- Participo da análise de demandas, de decisões técnicas, da implementação de soluções e da correção de bugs.
+- Uso Swift Package Manager (SPM), Tuist, XCTest e Git no dia a dia e participo de revisões de código e discussões técnicas.
+
+### dti digital · Estágio em Desenvolvimento de Software iOS
+
 Durante meu estágio de desenvolvimento iOS na [dti digital](https://www.dtidigital.com.br/), trabalhei no desenvolvimento e na manutenção de funcionalidades em Swift e SwiftUI para um produto internacional. Minha experiência inclui integração com APIs REST, correção de bugs, melhoria contínua do código e colaboração em equipe com Scrum, Git, GitHub, pull requests e revisões de código.
 
 **iOS:** Swift, SwiftUI, MVVM, protocolos, Server-Driven UI (SDUI), Swift Package Manager (SPM), Tuist, XCTest e Swift Testing.
